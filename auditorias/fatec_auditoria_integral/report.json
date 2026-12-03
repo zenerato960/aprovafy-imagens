@@ -10847,16 +10847,16 @@
   },
   {
     "path": "imagens/fatec/oficial/2023_1/questao_030.png",
-    "width": 470,
-    "height": 508,
+    "width": 475,
+    "height": 481,
     "margins": {
       "left": 0,
-      "right": 11,
+      "right": 16,
       "top": 11,
-      "bottom": 5
+      "bottom": 0
     },
     "skew_deg": 0.0,
-    "horiz_weight": 10319.4,
+    "horiz_weight": 6496.4,
     "clip_flag": true,
     "skew_flag": false,
     "extreme_aspect": false,
@@ -10950,7 +10950,7 @@
   {
     "path": "imagens/fatec/oficial/2023_1/questao_047.png",
     "width": 933,
-    "height": 701,
+    "height": 530,
     "margins": {
       "left": 6,
       "right": 5,
@@ -10958,7 +10958,7 @@
       "bottom": 5
     },
     "skew_deg": 0.0,
-    "horiz_weight": 30122.0,
+    "horiz_weight": 26559.3,
     "clip_flag": false,
     "skew_flag": false,
     "extreme_aspect": false,
@@ -10966,13 +10966,13 @@
   },
   {
     "path": "imagens/fatec/oficial/2023_1/questao_049.png",
-    "width": 658,
+    "width": 641,
     "height": 176,
     "margins": {
       "left": 14,
-      "right": 6,
+      "right": 16,
       "top": 2,
-      "bottom": 0
+      "bottom": 12
     },
     "skew_deg": 0.0,
     "horiz_weight": 0,
@@ -11901,20 +11901,20 @@
   },
   {
     "path": "imagens/fatec/oficial/2025_2/questao_041.png",
-    "width": 1313,
+    "width": 1333,
     "height": 709,
     "margins": {
-      "left": 0,
+      "left": 17,
       "right": 36,
       "top": 8,
       "bottom": 10
     },
     "skew_deg": 0.0,
     "horiz_weight": 0,
-    "clip_flag": true,
+    "clip_flag": false,
     "skew_flag": false,
     "extreme_aspect": false,
-    "flagged": true
+    "flagged": false
   },
   {
     "path": "imagens/fatec/oficial/2025_2/questao_044.png",

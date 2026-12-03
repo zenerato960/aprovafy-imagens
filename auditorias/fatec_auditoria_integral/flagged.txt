@@ -186,7 +186,6 @@ imagens/fatec/oficial/2024_1/questao_018.png
 imagens/fatec/oficial/2024_1/questao_047.png
 imagens/fatec/oficial/2024_2/questao_021.png
 imagens/fatec/oficial/2024_2/questao_052.png
-imagens/fatec/oficial/2025_2/questao_041.png
 imagens/fatec/oficial/2026_1/questao_003.png
 imagens/fatec/oficial/2026_1/questao_044.png
 imagens/fatec/oficial/2026_2/questao_011.png
